@@ -18,4 +18,4 @@ if idade == 18:
 elif idade > 18:
     print(f"Você já passou em {idade - 18} ano(s) do tempo do alistamento.")  
 else:
-    print(f"Você ainda deverá se alistar ao serviço militar. Você ainda tem {18 - idade} ano(s) para apresentar-se ao servico militar")  
+    print(f"Você ainda deverá se alistar ao serviço militar. Você ainda tem {18 - idade} ano(s) para apresentar-se ao serviço militar")  
