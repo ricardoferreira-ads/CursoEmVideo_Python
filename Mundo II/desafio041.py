@@ -7,3 +7,22 @@
 - Acima: MASTER
 
 """
+from datetime import date
+
+anoNasc = int(input('Informe sua idade: '))
+
+anoAtual = date.today().year
+idade = anoAtual - anoNasc
+
+if idade <= 9:
+    print(f'Você tem {idade} anos. Você está na categoria MIRIM')
+elif idade <= 14:
+    print(f'Você tem {idade} anos. Você está na categoria INFANTIL')
+elif idade <= 19:
+    print(f'Você tem {idade} anos. Você está na categoria JUNIOR')
+elif idade <= 20:
+    print(f'Você tem {idade} anos. Você está na categoria SENIOR')
+else:
+    print(f'Você tem {idade} anos. Você está na categoria MASTER')    
+
+
