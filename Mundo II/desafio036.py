@@ -14,7 +14,7 @@ if vlrImovel >= valParcelaUsuario:
 O valor da parcela será de R${:.2f} e excede o valor de 30% do seu salário mensal.
 """.format(vlrImovel))
 else:
-    print("""Parabéns. Seu imprestimo foi aprovado. "
+    print("""Parabéns. Seu imprestimo foi aprovado. 
 O valor da parcela será de R${:.2f} ao longo de {} meses.
 """.format(vlrImovel, tempo))
 

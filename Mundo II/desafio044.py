@@ -25,6 +25,9 @@ elif CondPagamento == 2:
 elif CondPagamento == 3:
     vlrPagar = valor
     print(f'2x no cartão --> PREÇO NORMAL: {vlrPagar:.2f}')
+    print(f'O valor da parcela será de 2x {(vlrPagar / 2):.2f}')
 elif CondPagamento == 4:
     vlrPagar = valor + (valor * 0.20)
     print(f'3x ou mais no cartão --> 20% de juros: {vlrPagar:.2f}')
+    qParcelas = int(input('Insira quantas vezes: '))
+    print(f'O valor de sua parcela será: {(vlrPagar / qParcelas):.2f}')
